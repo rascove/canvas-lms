@@ -1,19 +1,5 @@
 {
-  "name": "canvas-lms",
-  "dockerComposeFile": [],
-  "service": "web",
-  "workspaceFolder": "/usr/src/app",
-  "customizations": {
-    "vscode": {
-      "extensions": [
-        "biomejs.biome",
-        "dbaeumer.vscode-eslint",
-        "koichisasada.vscode-rdbg",
-        "ms-azuretools.vscode-docker",
-        "redhat.vscode-yaml",
-        "Shopify.ruby-lsp",
-        "eamodio.gitlens"
-      ]
-    }
-  }
+  "name": "Canvas LMS Development",
+  "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
+  "workspaceFolder": "/workspaces/canvas-lms"
 }
