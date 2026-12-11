@@ -1,5 +1,11 @@
 {
   "name": "Canvas LMS Development",
   "image": "mcr.microsoft.com/devcontainers/base:ubuntu-22.04",
-  "workspaceFolder": "/workspaces/canvas-lms"
+  "workspaceFolder": "/workspaces/canvas-lms",
+  "features": {
+    "ghcr.io/devcontainers/features/docker-in-docker:2": {
+      "version": "latest",
+      "moby": true
+    }
+  }
 }
